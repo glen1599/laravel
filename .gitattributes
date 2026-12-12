@@ -1,5 +1,7 @@
 * text=auto eol=lf
 
+*.bat text eol=crlf
+*.zip binary
 *.blade.php diff=html
 *.css diff=css
 *.html diff=html

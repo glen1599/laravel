@@ -27,6 +27,25 @@ Teknologi: Laravel 13 (PHP 8.3+, pola MVC), MySQL, halaman HTML + CSS yang diren
 
 ## Menjalankan aplikasi
 
+### Windows (cara cepat)
+
+1. Nyalakan **MySQL** (XAMPP Control Panel → Start MySQL, atau Laragon → Start All).
+2. Klik dua kali **`1.bat`**. Skrip ini akan:
+   - menyiapkan PHP (memakai PHP portable di folder `php-windows` bila tidak ada PHP 8.3+ di komputer),
+   - membuat `.env` dari `.env.example` saat pertama kali,
+   - membuat database `laundry` bila belum ada, lalu menjalankan migrasi dan data awal,
+   - menjalankan server di http://127.0.0.1:8000.
+3. Biarkan jendela `1.bat` tetap terbuka selama aplikasi dipakai.
+
+| File | Fungsi |
+|---|---|
+| `1.bat` | Menyiapkan proyek lalu menjalankan server |
+| `2.bat` | Membuka Command Prompt dengan PHP portable aktif (untuk `php artisan ...`) |
+| `3.bat` | Memeriksa proyek: sintaks PHP, view, migrasi, route, dan tes halaman (jalankan saat server hidup) |
+| `4.bat` | Mengembalikan data ke kondisi awal |
+
+### Manual (semua OS)
+
 1. Nyalakan MySQL (misalnya lewat XAMPP atau Laragon), lalu buat database kosong bernama `laundry`.
 2. Jalankan perintah berikut di folder proyek:
 
@@ -41,7 +60,7 @@ php artisan serve --host=127.0.0.1 --port=8000
 
 ### Menjalankan kembali
 
-Nyalakan lagi MySQL, lalu jalankan `php artisan serve --host=127.0.0.1 --port=8000`. Data lama tetap ada.
+Nyalakan lagi MySQL, lalu jalankan `1.bat` (atau `php artisan serve --host=127.0.0.1 --port=8000`). Data lama tetap ada.
 
 Layanan yang tersedia: Cuci Kering (Rp6.000/kg), Cuci Setrika (Rp8.000/kg), Setrika Saja (Rp5.000/kg), dan Cuci Selimut (Rp12.000/kg, belum punya pesanan). Pesanan baru mendapat kode lanjutan L-004, L-005, dan seterusnya.
 
