@@ -43,18 +43,6 @@ php artisan serve --host=127.0.0.1 --port=8000
 
 Nyalakan lagi MySQL, lalu jalankan `php artisan serve --host=127.0.0.1 --port=8000`. Data lama tetap ada.
 
-### Mengembalikan data ke kondisi awal
-
-```bash
-php artisan laundry:reset
-```
-
-| Kode | Pelanggan | Layanan | Berat | Total | Status |
-|---|---|---|---|---|---|
-| L-001 | Budi | Cuci Setrika | 3 kg | Rp24.000 | Diterima |
-| L-002 | Budi | Cuci Kering | 2,5 kg | Rp15.000 | Dicuci |
-| L-003 | Sari | Setrika Saja | 4 kg | Rp20.000 | Diterima |
-
 Layanan yang tersedia: Cuci Kering (Rp6.000/kg), Cuci Setrika (Rp8.000/kg), Setrika Saja (Rp5.000/kg), dan Cuci Selimut (Rp12.000/kg, belum punya pesanan). Pesanan baru mendapat kode lanjutan L-004, L-005, dan seterusnya.
 
 ## Langkah uji
